@@ -1,0 +1,4423 @@
+[
+    {
+        "weaponName": "GADGET_NIGHTVISION",
+        "hash": {
+            "signed": -1491061156,
+            "unsigned": 2803906140,
+            "hex": "0xA720365C"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "GADGET_PARACHUTE",
+        "hash": {
+            "signed": -72657034,
+            "unsigned": 4222310262,
+            "hex": "0xFBAB5776"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_AKULA_BARRAGE",
+        "hash": {
+            "signed": -2012408590,
+            "unsigned": 2282558706,
+            "hex": "0x880D14F2"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_AKULA_MINIGUN",
+        "hash": {
+            "signed": 431576697,
+            "unsigned": 431576697,
+            "hex": "0x19B95679"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_AKULA_MISSILE",
+        "hash": {
+            "signed": 2092838988,
+            "unsigned": 2092838988,
+            "hex": "0x7CBE304C"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_AKULA_TURRET_DUAL",
+        "hash": {
+            "signed": 476907586,
+            "unsigned": 476907586,
+            "hex": "0x1C6D0842"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_AKULA_TURRET_SINGLE",
+        "hash": {
+            "signed": -1246512723,
+            "unsigned": 3048454573,
+            "hex": "0xB5B3B9AD"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ANNIHILATOR2_BARRAGE",
+        "hash": {
+            "signed": 903400592,
+            "unsigned": 903400592,
+            "hex": "0x35D8CC90"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist4"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ANNIHILATOR2_MINI",
+        "hash": {
+            "signed": -889795263,
+            "unsigned": 3405172033,
+            "hex": "0xCAF6CD41"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist4"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ANNIHILATOR2_MISSILE",
+        "hash": {
+            "signed": -949238089,
+            "unsigned": 3345729207,
+            "hex": "0xC76BC6B7"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist4"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_APC_CANNON",
+        "hash": {
+            "signed": 328167896,
+            "unsigned": 328167896,
+            "hex": "0x138F71D8"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_APC_MG",
+        "hash": {
+            "signed": 190244068,
+            "unsigned": 190244068,
+            "hex": "0x0B56E4E4"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_APC_MISSILE",
+        "hash": {
+            "signed": 1151689097,
+            "unsigned": 1151689097,
+            "hex": "0x44A56189"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ARDENT_MG",
+        "hash": {
+            "signed": -1001503935,
+            "unsigned": 3293463361,
+            "hex": "0xC44E4341"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_AVENGER3_MINIGUN",
+        "hash": {
+            "signed": -1706853385,
+            "unsigned": 2588113911,
+            "hex": "0x9A437BF7"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2023_01"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_AVENGER3_MISSILE",
+        "hash": {
+            "signed": -10997833,
+            "unsigned": 4283969463,
+            "hex": "0xFF582FB7"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2023_01"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_AVENGER_CANNON",
+        "hash": {
+            "signed": -1738072005,
+            "unsigned": 2556895291,
+            "hex": "0x9867203B"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BARRAGE_REAR_GL",
+        "hash": {
+            "signed": -1538514291,
+            "unsigned": 2756453005,
+            "hex": "0xA44C228D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BARRAGE_REAR_MG",
+        "hash": {
+            "signed": 1200179045,
+            "unsigned": 1200179045,
+            "hex": "0x47894765"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BARRAGE_REAR_MINIGUN",
+        "hash": {
+            "signed": 525623141,
+            "unsigned": 525623141,
+            "hex": "0x1F545F65"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BARRAGE_TOP_MG",
+        "hash": {
+            "signed": -146175596,
+            "unsigned": 4148791700,
+            "hex": "0xF7498994"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BARRAGE_TOP_MINIGUN",
+        "hash": {
+            "signed": 1000258817,
+            "unsigned": 1000258817,
+            "hex": "0x3B9EBD01"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BOMB",
+        "hash": {
+            "signed": -1695500020,
+            "unsigned": 2599467276,
+            "hex": "0x9AF0B90C"
+        },
+        "size": {
+            "width": 0.26,
+            "length": 0.26,
+            "height": 1.28
+        },
+        "triangles": 544,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BOMB_CLUSTER",
+        "hash": {
+            "signed": 220773539,
+            "unsigned": 220773539,
+            "hex": "0x0D28BCA3"
+        },
+        "size": {
+            "width": 0.26,
+            "length": 0.26,
+            "height": 1.28
+        },
+        "triangles": 544,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BOMB_GAS",
+        "hash": {
+            "signed": 1430300958,
+            "unsigned": 1430300958,
+            "hex": "0x5540A91E"
+        },
+        "size": {
+            "width": 0.2,
+            "length": 0.2,
+            "height": 1.29
+        },
+        "triangles": 454,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BOMB_INCENDIARY",
+        "hash": {
+            "signed": 1794615063,
+            "unsigned": 1794615063,
+            "hex": "0x6AF7A717"
+        },
+        "size": {
+            "width": 0.24,
+            "length": 0.24,
+            "height": 1.29
+        },
+        "triangles": 390,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BOMB_STANDARD_WIDE",
+        "hash": {
+            "signed": 1856325840,
+            "unsigned": 1856325840,
+            "hex": "0x6EA548D0"
+        },
+        "size": {
+            "width": 0.26,
+            "length": 0.26,
+            "height": 1.28
+        },
+        "triangles": 544,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BOMB_WATER",
+        "hash": {
+            "signed": -196819768,
+            "unsigned": 4098147528,
+            "hex": "0xF444C4C8"
+        },
+        "size": {
+            "width": 0.26,
+            "length": 0.26,
+            "height": 1.28
+        },
+        "triangles": 544,
+        "pack": "mpsum"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BOMBUSHKA_CANNON",
+        "hash": {
+            "signed": -666617255,
+            "unsigned": 3628350041,
+            "hex": "0xD8443A59"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BOMBUSHKA_DUALMG",
+        "hash": {
+            "signed": 741027160,
+            "unsigned": 741027160,
+            "hex": "0x2C2B2D58"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BRUISER2_50CAL_LASER",
+        "hash": {
+            "signed": 1030357398,
+            "unsigned": 1030357398,
+            "hex": "0x3D6A0196"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BRUISER_50CAL",
+        "hash": {
+            "signed": -683817471,
+            "unsigned": 3611149825,
+            "hex": "0xD73DC601"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BRUTUS2_50CAL_LASER",
+        "hash": {
+            "signed": 1757914307,
+            "unsigned": 1757914307,
+            "hex": "0x68C7A4C3"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_BRUTUS_50CAL",
+        "hash": {
+            "signed": -346137590,
+            "unsigned": 3948829706,
+            "hex": "0xEB5E5C0A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_CANNON_BLAZER",
+        "hash": {
+            "signed": -335937730,
+            "unsigned": 3959029566,
+            "hex": "0xEBF9FF3E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpimportexport"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_CARACARA3_MG",
+        "hash": {
+            "signed": 1161934564,
+            "unsigned": 1161934564,
+            "hex": "0x4541B6E4"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2026_01"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_CARACARA_MG",
+        "hash": {
+            "signed": 1817275304,
+            "unsigned": 1817275304,
+            "hex": "0x6C516BA8"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpassault"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_CARACARA_MINIGUN",
+        "hash": {
+            "signed": 1338760315,
+            "unsigned": 1338760315,
+            "hex": "0x4FCBDC7B"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpassault"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_CHERNO_MISSILE",
+        "hash": {
+            "signed": -1572351938,
+            "unsigned": 2722615358,
+            "hex": "0xA247D03E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_COMET_MG",
+        "hash": {
+            "signed": -358074893,
+            "unsigned": 3936892403,
+            "hex": "0xEAA835F3"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_CONADA2_MINIGUN",
+        "hash": {
+            "signed": 1970843883,
+            "unsigned": 1970843883,
+            "hex": "0x7578B0EB"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2023_01"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_CONADA2_MISSILE",
+        "hash": {
+            "signed": 1389128849,
+            "unsigned": 1389128849,
+            "hex": "0x52CC6C91"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2023_01"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_DEATHBIKE2_MINIGUN_LASER",
+        "hash": {
+            "signed": -385086487,
+            "unsigned": 3909880809,
+            "hex": "0xE90C0BE9"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_DEATHBIKE_DUALMINIGUN",
+        "hash": {
+            "signed": 490982948,
+            "unsigned": 490982948,
+            "hex": "0x1D43CE24"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_DELUXO_MG",
+        "hash": {
+            "signed": -1694538890,
+            "unsigned": 2600428406,
+            "hex": "0x9AFF6376"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_DELUXO_MISSILE",
+        "hash": {
+            "signed": -1258723020,
+            "unsigned": 3036244276,
+            "hex": "0xB4F96934"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_DOGFIGHTER_MG",
+        "hash": {
+            "signed": 1595421922,
+            "unsigned": 1595421922,
+            "hex": "0x5F1834E2"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_DOGFIGHTER_MISSILE",
+        "hash": {
+            "signed": -901318531,
+            "unsigned": 3393648765,
+            "hex": "0xCA46F87D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_DOMINATOR4_50CAL",
+        "hash": {
+            "signed": -133391601,
+            "unsigned": 4161575695,
+            "hex": "0xF80C9B0F"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_DOMINATOR5_50CAL_LASER",
+        "hash": {
+            "signed": -1272681889,
+            "unsigned": 3022285407,
+            "hex": "0xB4246A5F"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_DUNE_GRENADELAUNCHER",
+        "hash": {
+            "signed": -1594068723,
+            "unsigned": 2700898573,
+            "hex": "0xA0FC710D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_DUNE_MG",
+        "hash": {
+            "signed": -787150897,
+            "unsigned": 3507816399,
+            "hex": "0xD11507CF"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_DUNE_MINIGUN",
+        "hash": {
+            "signed": 1416047217,
+            "unsigned": 1416047217,
+            "hex": "0x54672A71"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_DUSTER2_MINIGUN",
+        "hash": {
+            "signed": -1627147682,
+            "unsigned": 2667819614,
+            "hex": "0x9F03B25E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2024_02"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ENEMY_LASER",
+        "hash": {
+            "signed": 1566990507,
+            "unsigned": 1566990507,
+            "hex": "0x5D6660AB"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_FLAMETHROWER",
+        "hash": {
+            "signed": -1291819974,
+            "unsigned": 3003147322,
+            "hex": "0xB300643A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_FLAMETHROWER_SCIFI",
+        "hash": {
+            "signed": -2112637790,
+            "unsigned": 2182329506,
+            "hex": "0x8213B4A2"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_GRANGER2_MG",
+        "hash": {
+            "signed": -354229862,
+            "unsigned": 3940737434,
+            "hex": "0xEAE2E19A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsecurity"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_HACKER_MISSILE",
+        "hash": {
+            "signed": 1987049393,
+            "unsigned": 1987049393,
+            "hex": "0x766FF7B1"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_HACKER_MISSILE_HOMING",
+        "hash": {
+            "signed": 2011877270,
+            "unsigned": 2011877270,
+            "hex": "0x77EACF96"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_HALFTRACK_DUALMG",
+        "hash": {
+            "signed": 1331922171,
+            "unsigned": 1331922171,
+            "hex": "0x4F6384FB"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_HALFTRACK_QUADMG",
+        "hash": {
+            "signed": 1226518132,
+            "unsigned": 1226518132,
+            "hex": "0x491B2E74"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_HAVOK_MINIGUN",
+        "hash": {
+            "signed": 855547631,
+            "unsigned": 855547631,
+            "hex": "0x32FE9EEF"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_HUNTER_BARRAGE",
+        "hash": {
+            "signed": 785467445,
+            "unsigned": 785467445,
+            "hex": "0x2ED14835"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_HUNTER_CANNON",
+        "hash": {
+            "signed": 704686874,
+            "unsigned": 704686874,
+            "hex": "0x2A00AB1A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_HUNTER_MG",
+        "hash": {
+            "signed": 1119518887,
+            "unsigned": 1119518887,
+            "hex": "0x42BA80A7"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_HUNTER_MISSILE",
+        "hash": {
+            "signed": 153396725,
+            "unsigned": 153396725,
+            "hex": "0x0924A5F5"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_IGNUS2_TURRET_MINI",
+        "hash": {
+            "signed": -426544550,
+            "unsigned": 3868422746,
+            "hex": "0xE693725A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpg9ec"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_IMPALER2_50CAL",
+        "hash": {
+            "signed": 1599495177,
+            "unsigned": 1599495177,
+            "hex": "0x5F565C09"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_IMPALER3_50CAL_LASER",
+        "hash": {
+            "signed": -1933706104,
+            "unsigned": 2361261192,
+            "hex": "0x8CBDFC88"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_IMPERATOR2_50CAL_LASER",
+        "hash": {
+            "signed": 2014823718,
+            "unsigned": 2014823718,
+            "hex": "0x7817C526"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_IMPERATOR_50CAL",
+        "hash": {
+            "signed": -1235040645,
+            "unsigned": 3059926651,
+            "hex": "0xB662C67B"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_INSURGENT_MINIGUN",
+        "hash": {
+            "signed": -1433899528,
+            "unsigned": 2861067768,
+            "hex": "0xAA886DF8"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ISSI4_50CAL",
+        "hash": {
+            "signed": 1984488269,
+            "unsigned": 1984488269,
+            "hex": "0x7648E34D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ISSI5_50CAL_LASER",
+        "hash": {
+            "signed": 1988061477,
+            "unsigned": 1988061477,
+            "hex": "0x767F6925"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_JB700_MG",
+        "hash": {
+            "signed": 926602556,
+            "unsigned": 926602556,
+            "hex": "0x373AD53C"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist3"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_KHANJALI_CANNON",
+        "hash": {
+            "signed": 507170720,
+            "unsigned": 507170720,
+            "hex": "0x1E3ACFA0"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_KHANJALI_CANNON_HEAVY",
+        "hash": {
+            "signed": -2088013459,
+            "unsigned": 2206953837,
+            "hex": "0x838B716D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_KHANJALI_GL",
+        "hash": {
+            "signed": 394659298,
+            "unsigned": 394659298,
+            "hex": "0x178605E2"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_KHANJALI_MG",
+        "hash": {
+            "signed": 711953949,
+            "unsigned": 711953949,
+            "hex": "0x2A6F8E1D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_KOSATKA_TORPEDO",
+        "hash": {
+            "signed": 1658983438,
+            "unsigned": 1658983438,
+            "hex": "0x62E2140E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist4"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MENACER_MG",
+        "hash": {
+            "signed": -540346204,
+            "unsigned": 3754621092,
+            "hex": "0xDFCAF8A4"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MICROLIGHT_MG",
+        "hash": {
+            "signed": -991944340,
+            "unsigned": 3303022956,
+            "hex": "0xC4E0216C"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MINE",
+        "hash": {
+            "signed": 1508567460,
+            "unsigned": 1508567460,
+            "hex": "0x59EAE9A4"
+        },
+        "size": {
+            "width": 0.41,
+            "length": 0.41,
+            "height": 0.11
+        },
+        "triangles": 1481,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MINE_EMP",
+        "hash": {
+            "signed": 1776356704,
+            "unsigned": 1776356704,
+            "hex": "0x69E10D60"
+        },
+        "size": {
+            "width": 0.41,
+            "length": 0.41,
+            "height": 0.11
+        },
+        "triangles": 1481,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MINE_EMP_RC",
+        "hash": {
+            "signed": 1414837446,
+            "unsigned": 1414837446,
+            "hex": "0x5454B4C6"
+        },
+        "size": {
+            "width": 0.27,
+            "length": 0.27,
+            "height": 0.05
+        },
+        "triangles": 564,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MINE_KINETIC",
+        "hash": {
+            "signed": 1007245390,
+            "unsigned": 1007245390,
+            "hex": "0x3C09584E"
+        },
+        "size": {
+            "width": 0.41,
+            "length": 0.41,
+            "height": 0.11
+        },
+        "triangles": 1481,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MINE_KINETIC_RC",
+        "hash": {
+            "signed": 623572320,
+            "unsigned": 623572320,
+            "hex": "0x252AF560"
+        },
+        "size": {
+            "width": 0.27,
+            "length": 0.27,
+            "height": 0.05
+        },
+        "triangles": 564,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MINE_SLICK",
+        "hash": {
+            "signed": 1459276487,
+            "unsigned": 1459276487,
+            "hex": "0x56FACAC7"
+        },
+        "size": {
+            "width": 0.41,
+            "length": 0.41,
+            "height": 0.11
+        },
+        "triangles": 1481,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MINE_SLICK_RC",
+        "hash": {
+            "signed": -2065138921,
+            "unsigned": 2229828375,
+            "hex": "0x84E87B17"
+        },
+        "size": {
+            "width": 0.27,
+            "length": 0.27,
+            "height": 0.05
+        },
+        "triangles": 564,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MINE_SPIKE",
+        "hash": {
+            "signed": -647126932,
+            "unsigned": 3647840364,
+            "hex": "0xD96DA06C"
+        },
+        "size": {
+            "width": 0.41,
+            "length": 0.41,
+            "height": 0.11
+        },
+        "triangles": 1481,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MINE_SPIKE_RC",
+        "hash": {
+            "signed": 2083192401,
+            "unsigned": 2083192401,
+            "hex": "0x7C2AFE51"
+        },
+        "size": {
+            "width": 0.27,
+            "length": 0.27,
+            "height": 0.05
+        },
+        "triangles": 564,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MINE_TAR",
+        "hash": {
+            "signed": -197031008,
+            "unsigned": 4097936288,
+            "hex": "0xF4418BA0"
+        },
+        "size": {
+            "width": 0.41,
+            "length": 0.41,
+            "height": 0.11
+        },
+        "triangles": 1481,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MINE_TAR_RC",
+        "hash": {
+            "signed": 2100589782,
+            "unsigned": 2100589782,
+            "hex": "0x7D3474D6"
+        },
+        "size": {
+            "width": 0.27,
+            "length": 0.27,
+            "height": 0.05
+        },
+        "triangles": 564,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MOBILEOPS_CANNON",
+        "hash": {
+            "signed": -448894556,
+            "unsigned": 3846072740,
+            "hex": "0xE53E69A4"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MOGUL_DUALNOSE",
+        "hash": {
+            "signed": -437014993,
+            "unsigned": 3857952303,
+            "hex": "0xE5F3AE2F"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MOGUL_DUALTURRET",
+        "hash": {
+            "signed": -1171817471,
+            "unsigned": 3123149825,
+            "hex": "0xBA277C01"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MOGUL_NOSE",
+        "hash": {
+            "signed": -166158518,
+            "unsigned": 4128808778,
+            "hex": "0xF6189F4A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MOGUL_TURRET",
+        "hash": {
+            "signed": -486730914,
+            "unsigned": 3808236382,
+            "hex": "0xE2FD135E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MONSTER3_GLKIN",
+        "hash": {
+            "signed": -441560099,
+            "unsigned": 3853407197,
+            "hex": "0xE5AE53DD"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MORTAR_EXPLOSIVE",
+        "hash": {
+            "signed": -1582773038,
+            "unsigned": 2712194258,
+            "hex": "0xA1A8CCD2"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MORTAR_KINETIC",
+        "hash": {
+            "signed": 1663705853,
+            "unsigned": 1663705853,
+            "hex": "0x632A22FD"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MULE4_MG",
+        "hash": {
+            "signed": -2074769625,
+            "unsigned": 2220197671,
+            "hex": "0x84558727"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MULE4_MISSILE",
+        "hash": {
+            "signed": 1198717003,
+            "unsigned": 1198717003,
+            "hex": "0x4772F84B"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_MULE4_TURRET_GL",
+        "hash": {
+            "signed": -586003867,
+            "unsigned": 3708963429,
+            "hex": "0xDD124A65"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_NIGHTSHARK_MG",
+        "hash": {
+            "signed": -1508194956,
+            "unsigned": 2786772340,
+            "hex": "0xA61AC574"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_NOSE_TURRET_VALKYRIE",
+        "hash": {
+            "signed": 1097917585,
+            "unsigned": 1097917585,
+            "hex": "0x4170E491"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_OPPRESSOR2_CANNON",
+        "hash": {
+            "signed": -699583383,
+            "unsigned": 3595383913,
+            "hex": "0xD64D3469"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_OPPRESSOR2_MG",
+        "hash": {
+            "signed": -498786858,
+            "unsigned": 3796180438,
+            "hex": "0xE2451DD6"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_OPPRESSOR2_MISSILE",
+        "hash": {
+            "signed": 1966766321,
+            "unsigned": 1966766321,
+            "hex": "0x753A78F1"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_OPPRESSOR_MG",
+        "hash": {
+            "signed": -651022627,
+            "unsigned": 3643944669,
+            "hex": "0xD9322EDD"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_OPPRESSOR_MISSILE",
+        "hash": {
+            "signed": -1950890434,
+            "unsigned": 2344076862,
+            "hex": "0x8BB7C63E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_PARAGON2_MG",
+        "hash": {
+            "signed": 749486726,
+            "unsigned": 749486726,
+            "hex": "0x2CAC4286"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpvinewood"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_PATROLBOAT_DUALMG",
+        "hash": {
+            "signed": 1278194921,
+            "unsigned": 1278194921,
+            "hex": "0x4C2FB4E9"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist4"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_PLANE_ROCKET",
+        "hash": {
+            "signed": -821520672,
+            "unsigned": 3473446624,
+            "hex": "0xCF0896E0"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_PLAYER_BULLET",
+        "hash": {
+            "signed": 1259576109,
+            "unsigned": 1259576109,
+            "hex": "0x4B139B2D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_PLAYER_BUZZARD",
+        "hash": {
+            "signed": 1186503822,
+            "unsigned": 1186503822,
+            "hex": "0x46B89C8E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_PLAYER_HUNTER",
+        "hash": {
+            "signed": -1625648674,
+            "unsigned": 2669318622,
+            "hex": "0x9F1A91DE"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_PLAYER_LASER",
+        "hash": {
+            "signed": -268631733,
+            "unsigned": 4026335563,
+            "hex": "0xEFFD014B"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_PLAYER_LAZER",
+        "hash": {
+            "signed": -494786007,
+            "unsigned": 3800181289,
+            "hex": "0xE2822A29"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_PLAYER_SAVAGE",
+        "hash": {
+            "signed": 1638077257,
+            "unsigned": 1638077257,
+            "hex": "0x61A31349"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_POUNDER2_BARRAGE",
+        "hash": {
+            "signed": -1838445340,
+            "unsigned": 2456521956,
+            "hex": "0x926B8CE4"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_POUNDER2_GL",
+        "hash": {
+            "signed": -1827078378,
+            "unsigned": 2467888918,
+            "hex": "0x9318FF16"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_POUNDER2_MINI",
+        "hash": {
+            "signed": -2031683506,
+            "unsigned": 2263283790,
+            "hex": "0x86E6F84E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_POUNDER2_MISSILE",
+        "hash": {
+            "signed": 162065050,
+            "unsigned": 162065050,
+            "hex": "0x09A8EA9A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_RADAR",
+        "hash": {
+            "signed": -764006018,
+            "unsigned": 3530961278,
+            "hex": "0xD276317E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_RAIJU_CANNONS",
+        "hash": {
+            "signed": -1155745516,
+            "unsigned": 3139221780,
+            "hex": "0xBB1CB914"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2023_01"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_RAIJU_MISSILES",
+        "hash": {
+            "signed": 999645094,
+            "unsigned": 999645094,
+            "hex": "0x3B955FA6"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2023_01"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_RCTANK_FLAME",
+        "hash": {
+            "signed": -185710198,
+            "unsigned": 4109257098,
+            "hex": "0xF4EE498A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist3"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_RCTANK_GUN",
+        "hash": {
+            "signed": 1392289305,
+            "unsigned": 1392289305,
+            "hex": "0x52FCA619"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist3"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_RCTANK_LAZER",
+        "hash": {
+            "signed": 1475488848,
+            "unsigned": 1475488848,
+            "hex": "0x57F22C50"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist3"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_RCTANK_ROCKET",
+        "hash": {
+            "signed": 1995916491,
+            "unsigned": 1995916491,
+            "hex": "0x76F744CB"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist3"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_REVOLTER_MG",
+        "hash": {
+            "signed": -1117887894,
+            "unsigned": 3177079402,
+            "hex": "0xBD5E626A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ROGUE_CANNON",
+        "hash": {
+            "signed": -416629822,
+            "unsigned": 3878337474,
+            "hex": "0xE72ABBC2"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ROGUE_MG",
+        "hash": {
+            "signed": 158495693,
+            "unsigned": 158495693,
+            "hex": "0x097273CD"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ROGUE_MISSILE",
+        "hash": {
+            "signed": 1820910717,
+            "unsigned": 1820910717,
+            "hex": "0x6C88E47D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ROTORS",
+        "hash": {
+            "signed": -1323279794,
+            "unsigned": 2971687502,
+            "hex": "0xB1205A4E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_RUINER_BULLET",
+        "hash": {
+            "signed": 50118905,
+            "unsigned": 50118905,
+            "hex": "0x02FCC0F9"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpimportexport"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_RUINER_ROCKET",
+        "hash": {
+            "signed": 84788907,
+            "unsigned": 84788907,
+            "hex": "0x050DC6AB"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpimportexport"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SAVESTRA_MG",
+        "hash": {
+            "signed": -348002226,
+            "unsigned": 3946965070,
+            "hex": "0xEB41E84E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SCARAB2_50CAL_LASER",
+        "hash": {
+            "signed": -500306484,
+            "unsigned": 3794660812,
+            "hex": "0xE22DEDCC"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SCARAB_50CAL",
+        "hash": {
+            "signed": 562032424,
+            "unsigned": 562032424,
+            "hex": "0x217FEF28"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SCRAMJET_MG",
+        "hash": {
+            "signed": 231629074,
+            "unsigned": 231629074,
+            "hex": "0x0DCE6112"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SCRAMJET_MISSILE",
+        "hash": {
+            "signed": -1125578533,
+            "unsigned": 3169388763,
+            "hex": "0xBCE908DB"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SEABREEZE_MG",
+        "hash": {
+            "signed": 1371067624,
+            "unsigned": 1371067624,
+            "hex": "0x51B8D4E8"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SEARCHLIGHT",
+        "hash": {
+            "signed": -844344963,
+            "unsigned": 3450622333,
+            "hex": "0xCDAC517D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SEASPARROW2_MINIGUN",
+        "hash": {
+            "signed": -1863005876,
+            "unsigned": 2431961420,
+            "hex": "0x90F4C94C"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist4"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SLAMVAN4_50CAL",
+        "hash": {
+            "signed": 984313451,
+            "unsigned": 984313451,
+            "hex": "0x3AAB6E6B"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SLAMVAN5_50CAL_LASER",
+        "hash": {
+            "signed": 1368736686,
+            "unsigned": 1368736686,
+            "hex": "0x519543AE"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SPACE_ROCKET",
+        "hash": {
+            "signed": -123497569,
+            "unsigned": 4171469727,
+            "hex": "0xF8A3939F"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SPEEDO4_MG",
+        "hash": {
+            "signed": -939722436,
+            "unsigned": 3355244860,
+            "hex": "0xC7FCF93C"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SPEEDO4_TURRET_MG",
+        "hash": {
+            "signed": -699002559,
+            "unsigned": 3595964737,
+            "hex": "0xD6561141"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SPEEDO4_TURRET_MINI",
+        "hash": {
+            "signed": -1627504966,
+            "unsigned": 2667462330,
+            "hex": "0x9EFE3EBA"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_STREAMER_NOSEMG",
+        "hash": {
+            "signed": 1924051039,
+            "unsigned": 1924051039,
+            "hex": "0x72AEB05F"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2023_01"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_STRIKEFORCE_BARRAGE",
+        "hash": {
+            "signed": 968648323,
+            "unsigned": 968648323,
+            "hex": "0x39BC6683"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_STRIKEFORCE_CANNON",
+        "hash": {
+            "signed": 955522731,
+            "unsigned": 955522731,
+            "hex": "0x38F41EAB"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_STRIKEFORCE_MISSILE",
+        "hash": {
+            "signed": 519052682,
+            "unsigned": 519052682,
+            "hex": "0x1EF01D8A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SUB_MISSILE_HOMING",
+        "hash": {
+            "signed": -1427682623,
+            "unsigned": 2867284673,
+            "hex": "0xAAE74AC1"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist4"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SUBCAR_MG",
+        "hash": {
+            "signed": 1176362416,
+            "unsigned": 1176362416,
+            "hex": "0x461DDDB0"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SUBCAR_MISSILE",
+        "hash": {
+            "signed": -729187314,
+            "unsigned": 3565779982,
+            "hex": "0xD4897C0E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_SUBCAR_TORPEDO",
+        "hash": {
+            "signed": -410795078,
+            "unsigned": 3884172218,
+            "hex": "0xE783C3BA"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TAMPA_DUALMINIGUN",
+        "hash": {
+            "signed": 1744687076,
+            "unsigned": 1744687076,
+            "hex": "0x67FDCFE4"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TAMPA_FIXEDMINIGUN",
+        "hash": {
+            "signed": -624592211,
+            "unsigned": 3670375085,
+            "hex": "0xDAC57AAD"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TAMPA_MISSILE",
+        "hash": {
+            "signed": -1638383454,
+            "unsigned": 2656583842,
+            "hex": "0x9E5840A2"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TAMPA_MORTAR",
+        "hash": {
+            "signed": 1015268368,
+            "unsigned": 1015268368,
+            "hex": "0x3C83C410"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TANK",
+        "hash": {
+            "signed": 1945616459,
+            "unsigned": 1945616459,
+            "hex": "0x73F7C04B"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TECHNICAL_MINIGUN",
+        "hash": {
+            "signed": -611760632,
+            "unsigned": 3683206664,
+            "hex": "0xDB894608"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_THRUSTER_MG",
+        "hash": {
+            "signed": 1697521053,
+            "unsigned": 1697521053,
+            "hex": "0x652E1D9D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_THRUSTER_MISSILE",
+        "hash": {
+            "signed": 1177935125,
+            "unsigned": 1177935125,
+            "hex": "0x4635DD15"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TITAN2_105MM",
+        "hash": {
+            "signed": -928040630,
+            "unsigned": 3366926666,
+            "hex": "0xC8AF394A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2024_02"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TITAN2_25MM",
+        "hash": {
+            "signed": 729901544,
+            "unsigned": 729901544,
+            "hex": "0x2B8169E8"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2024_02"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TITAN2_40MM",
+        "hash": {
+            "signed": -1243608589,
+            "unsigned": 3051358707,
+            "hex": "0xB5E009F3"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2024_02"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TRAILER_DUALAA",
+        "hash": {
+            "signed": -2138288820,
+            "unsigned": 2156678476,
+            "hex": "0x808C4D4C"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TRAILER_MISSILE",
+        "hash": {
+            "signed": 341154295,
+            "unsigned": 341154295,
+            "hex": "0x145599F7"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TRAILER_QUADMG",
+        "hash": {
+            "signed": 1192341548,
+            "unsigned": 1192341548,
+            "hex": "0x4711B02C"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TULA_DUALMG",
+        "hash": {
+            "signed": -1328456693,
+            "unsigned": 2966510603,
+            "hex": "0xB0D15C0B"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TULA_MG",
+        "hash": {
+            "signed": 1217122433,
+            "unsigned": 1217122433,
+            "hex": "0x488BD081"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TULA_MINIGUN",
+        "hash": {
+            "signed": 376489128,
+            "unsigned": 376489128,
+            "hex": "0x1670C4A8"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TULA_NOSEMG",
+        "hash": {
+            "signed": 1100844565,
+            "unsigned": 1100844565,
+            "hex": "0x419D8E15"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TURRET_BOXVILLE",
+        "hash": {
+            "signed": -1253095144,
+            "unsigned": 3041872152,
+            "hex": "0xB54F4918"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpimportexport"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TURRET_DINGHY5_50CAL",
+        "hash": {
+            "signed": -1280223747,
+            "unsigned": 3014743549,
+            "hex": "0xB3B155FD"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist4"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TURRET_INSURGENT",
+        "hash": {
+            "signed": 1155224728,
+            "unsigned": 1155224728,
+            "hex": "0x44DB5498"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TURRET_LIMO",
+        "hash": {
+            "signed": 729375873,
+            "unsigned": 729375873,
+            "hex": "0x2B796481"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpapartment"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TURRET_PATROLBOAT_50CAL",
+        "hash": {
+            "signed": -548495295,
+            "unsigned": 3746472001,
+            "hex": "0xDF4EA041"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist4"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TURRET_TECHNICAL",
+        "hash": {
+            "signed": 2144528907,
+            "unsigned": 2144528907,
+            "hex": "0x7FD2EA0B"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_TURRET_VALKYRIE",
+        "hash": {
+            "signed": -1538179531,
+            "unsigned": 2756787765,
+            "hex": "0xA4513E35"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_VIGILANTE_MG",
+        "hash": {
+            "signed": -200835353,
+            "unsigned": 4094131943,
+            "hex": "0xF4077EE7"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_VIGILANTE_MISSILE",
+        "hash": {
+            "signed": 1347266149,
+            "unsigned": 1347266149,
+            "hex": "0x504DA665"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpsmuggler"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_VISERIS_MG",
+        "hash": {
+            "signed": -2019545594,
+            "unsigned": 2275421702,
+            "hex": "0x87A02E06"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_VOLATOL_DUALMG",
+        "hash": {
+            "signed": 1150790720,
+            "unsigned": 1150790720,
+            "hex": "0x4497AC40"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ZR3802_50CAL_LASER",
+        "hash": {
+            "signed": 570463164,
+            "unsigned": 570463164,
+            "hex": "0x220093BC"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "VEHICLE_WEAPON_ZR380_50CAL",
+        "hash": {
+            "signed": 1790524546,
+            "unsigned": 1790524546,
+            "hex": "0x6AB93C82"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "WEAPON_ACIDPACKAGE",
+        "hash": {
+            "signed": -135142818,
+            "unsigned": 4159824478,
+            "hex": "0xF7F1E25E"
+        },
+        "size": {
+            "width": 0.07,
+            "length": 0.08,
+            "height": 0.31
+        },
+        "triangles": 145,
+        "pack": "mpchristmas3"
+    },
+    {
+        "weaponName": "WEAPON_ADVANCEDRIFLE",
+        "hash": {
+            "signed": -1357824103,
+            "unsigned": 2937143193,
+            "hex": "0xAF113F99"
+        },
+        "size": {
+            "width": 0.63,
+            "length": 0.08,
+            "height": 0.21
+        },
+        "triangles": 987,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_AIR_DEFENCE_GUN",
+        "hash": {
+            "signed": 738733437,
+            "unsigned": 738733437,
+            "hex": "0x2C082D7D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpapartment"
+    },
+    {
+        "weaponName": "WEAPON_AIRSTRIKE_ROCKET",
+        "hash": {
+            "signed": 324506233,
+            "unsigned": 324506233,
+            "hex": "0x13579279"
+        },
+        "size": {
+            "width": 0.96,
+            "length": 0.13,
+            "height": 0.21
+        },
+        "triangles": 1810,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_ANIMAL",
+        "hash": {
+            "signed": -100946242,
+            "unsigned": 4194021054,
+            "hex": "0xF9FBAEBE"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_ANIMAL_RETRIEVER",
+        "hash": {
+            "signed": -440934790,
+            "unsigned": 3854032506,
+            "hex": "0xE5B7DE7A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_APPISTOL",
+        "hash": {
+            "signed": 584646201,
+            "unsigned": 584646201,
+            "hex": "0x22D8FE39"
+        },
+        "size": {
+            "width": 0.25,
+            "length": 0.03,
+            "height": 0.12
+        },
+        "triangles": 764,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_ARENA_HOMING_MISSILE",
+        "hash": {
+            "signed": 1686798800,
+            "unsigned": 1686798800,
+            "hex": "0x648A81D0"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "WEAPON_ARENA_MACHINE_GUN",
+        "hash": {
+            "signed": 889061222,
+            "unsigned": 889061222,
+            "hex": "0x34FDFF66"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "WEAPON_ASSAULTRIFLE",
+        "hash": {
+            "signed": -1074790547,
+            "unsigned": 3220176749,
+            "hex": "0xBFEFFF6D"
+        },
+        "size": {
+            "width": 0.89,
+            "length": 0.06,
+            "height": 0.18
+        },
+        "triangles": 1738,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_ASSAULTRIFLE_MK2",
+        "hash": {
+            "signed": 961495388,
+            "unsigned": 961495388,
+            "hex": "0x394F415C"
+        },
+        "size": {
+            "width": 0.87,
+            "length": 0.07,
+            "height": 0.19
+        },
+        "triangles": 3908,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "WEAPON_ASSAULTSHOTGUN",
+        "hash": {
+            "signed": -494615257,
+            "unsigned": 3800352039,
+            "hex": "0xE284C527"
+        },
+        "size": {
+            "width": 0.76,
+            "length": 0.07,
+            "height": 0.21
+        },
+        "triangles": 1866,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_ASSAULTSMG",
+        "hash": {
+            "signed": -270015777,
+            "unsigned": 4024951519,
+            "hex": "0xEFE7E2DF"
+        },
+        "size": {
+            "width": 0.61,
+            "length": 0.05,
+            "height": 0.2
+        },
+        "triangles": 1378,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_AUTOSHOTGUN",
+        "hash": {
+            "signed": 317205821,
+            "unsigned": 317205821,
+            "hex": "0x12E82D3D"
+        },
+        "size": {
+            "width": 0.35,
+            "length": 0.13,
+            "height": 0.17
+        },
+        "triangles": 1976,
+        "pack": "mpbiker"
+    },
+    {
+        "weaponName": "WEAPON_BALL",
+        "hash": {
+            "signed": 600439132,
+            "unsigned": 600439132,
+            "hex": "0x23C9F95C"
+        },
+        "size": {
+            "width": 0.09,
+            "length": 0.09,
+            "height": 0.09
+        },
+        "triangles": 120,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_BARBED_WIRE",
+        "hash": {
+            "signed": 1223143800,
+            "unsigned": 1223143800,
+            "hex": "0x48E7B178"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_BAT",
+        "hash": {
+            "signed": -1786099057,
+            "unsigned": 2508868239,
+            "hex": "0x958A4A8F"
+        },
+        "size": {
+            "width": 0.07,
+            "length": 0.07,
+            "height": 0.81
+        },
+        "triangles": 2018,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_BATTLEAXE",
+        "hash": {
+            "signed": -853065399,
+            "unsigned": 3441901897,
+            "hex": "0xCD274149"
+        },
+        "size": {
+            "width": 0.22,
+            "length": 0.04,
+            "height": 0.51
+        },
+        "triangles": 2721,
+        "pack": "mpbiker"
+    },
+    {
+        "weaponName": "WEAPON_BATTLERIFLE",
+        "hash": {
+            "signed": 1924557585,
+            "unsigned": 1924557585,
+            "hex": "0x72B66B11"
+        },
+        "size": {
+            "width": 0.81,
+            "length": 0.06,
+            "height": 0.18
+        },
+        "triangles": 6153,
+        "pack": "mp2023_02"
+    },
+    {
+        "weaponName": "WEAPON_BIRD_CRAP",
+        "hash": {
+            "signed": 1834887169,
+            "unsigned": 1834887169,
+            "hex": "0x6D5E2801"
+        },
+        "size": {
+            "width": 0.03,
+            "length": 0.02,
+            "height": 0.08
+        },
+        "triangles": 94,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_BLEEDING",
+        "hash": {
+            "signed": -1955384325,
+            "unsigned": 2339582971,
+            "hex": "0x8B7333FB"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_BOAR",
+        "hash": {
+            "signed": 861723357,
+            "unsigned": 861723357,
+            "hex": "0x335CDADD"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_BOTTLE",
+        "hash": {
+            "signed": -102323637,
+            "unsigned": 4192643659,
+            "hex": "0xF9E6AA4B"
+        },
+        "size": {
+            "width": 0.07,
+            "length": 0.07,
+            "height": 0.25
+        },
+        "triangles": 1658,
+        "pack": "mpbeach"
+    },
+    {
+        "weaponName": "WEAPON_BRIEFCASE",
+        "hash": {
+            "signed": -2000187721,
+            "unsigned": 2294779575,
+            "hex": "0x88C78EB7"
+        },
+        "size": {
+            "width": 0.38,
+            "length": 0.14,
+            "height": 0.32
+        },
+        "triangles": 1136,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_BRIEFCASE_02",
+        "hash": {
+            "signed": 28811031,
+            "unsigned": 28811031,
+            "hex": "0x01B79F17"
+        },
+        "size": {
+            "width": 0.45,
+            "length": 0.15,
+            "height": 0.4
+        },
+        "triangles": 1230,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_BRIEFCASE_03",
+        "hash": {
+            "signed": -1200386932,
+            "unsigned": 3094580364,
+            "hex": "0xB8738C8C"
+        },
+        "size": {
+            "width": 0.38,
+            "length": 0.14,
+            "height": 0.32
+        },
+        "triangles": 1357,
+        "pack": "mp2025_01"
+    },
+    {
+        "weaponName": "WEAPON_BULLPUPRIFLE",
+        "hash": {
+            "signed": 2132975508,
+            "unsigned": 2132975508,
+            "hex": "0x7F229F94"
+        },
+        "size": {
+            "width": 0.77,
+            "length": 0.06,
+            "height": 0.22
+        },
+        "triangles": 1343,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_BULLPUPRIFLE_MK2",
+        "hash": {
+            "signed": -2066285827,
+            "unsigned": 2228681469,
+            "hex": "0x84D6FAFD"
+        },
+        "size": {
+            "width": 0.61,
+            "length": 0.06,
+            "height": 0.23
+        },
+        "triangles": 3259,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "WEAPON_BULLPUPSHOTGUN",
+        "hash": {
+            "signed": -1654528753,
+            "unsigned": 2640438543,
+            "hex": "0x9D61E50F"
+        },
+        "size": {
+            "width": 0.67,
+            "length": 0.05,
+            "height": 0.23
+        },
+        "triangles": 1923,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_BZGAS",
+        "hash": {
+            "signed": -1600701090,
+            "unsigned": 2694266206,
+            "hex": "0xA0973D5E"
+        },
+        "size": {
+            "width": 0.08,
+            "length": 0.08,
+            "height": 0.18
+        },
+        "triangles": 730,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_CANDYCANE",
+        "hash": {
+            "signed": 1703483498,
+            "unsigned": 1703483498,
+            "hex": "0x6589186A"
+        },
+        "size": {
+            "width": 0.11,
+            "length": 0.02,
+            "height": 0.45
+        },
+        "triangles": 1216,
+        "pack": "mpchristmas3"
+    },
+    {
+        "weaponName": "WEAPON_CARBINERIFLE",
+        "hash": {
+            "signed": -2084633992,
+            "unsigned": 2210333304,
+            "hex": "0x83BF0278"
+        },
+        "size": {
+            "width": 0.75,
+            "length": 0.07,
+            "height": 0.21
+        },
+        "triangles": 2965,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_CARBINERIFLE_MK2",
+        "hash": {
+            "signed": -86904375,
+            "unsigned": 4208062921,
+            "hex": "0xFAD1F1C9"
+        },
+        "size": {
+            "width": 0.64,
+            "length": 0.06,
+            "height": 0.18
+        },
+        "triangles": 8230,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "WEAPON_CAT",
+        "hash": {
+            "signed": -495648874,
+            "unsigned": 3799318422,
+            "hex": "0xE274FF96"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_CERAMICPISTOL",
+        "hash": {
+            "signed": 727643628,
+            "unsigned": 727643628,
+            "hex": "0x2B5EF5EC"
+        },
+        "size": {
+            "width": 0.18,
+            "length": 0.03,
+            "height": 0.12
+        },
+        "triangles": 2000,
+        "pack": "mpheist3"
+    },
+    {
+        "weaponName": "WEAPON_COMBATMG",
+        "hash": {
+            "signed": 2144741730,
+            "unsigned": 2144741730,
+            "hex": "0x7FD62962"
+        },
+        "size": {
+            "width": 0.9,
+            "length": 0.12,
+            "height": 0.23
+        },
+        "triangles": 3590,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_COMBATMG_MK2",
+        "hash": {
+            "signed": -608341376,
+            "unsigned": 3686625920,
+            "hex": "0xDBBD7280"
+        },
+        "size": {
+            "width": 0.8,
+            "length": 0.11,
+            "height": 0.23
+        },
+        "triangles": 8390,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "WEAPON_COMBATPDW",
+        "hash": {
+            "signed": 171789620,
+            "unsigned": 171789620,
+            "hex": "0x0A3D4D34"
+        },
+        "size": {
+            "width": 0.67,
+            "length": 0.05,
+            "height": 0.21
+        },
+        "triangles": 6279,
+        "pack": "mpluxe"
+    },
+    {
+        "weaponName": "WEAPON_COMBATPISTOL",
+        "hash": {
+            "signed": 1593441988,
+            "unsigned": 1593441988,
+            "hex": "0x5EF9FEC4"
+        },
+        "size": {
+            "width": 0.19,
+            "length": 0.03,
+            "height": 0.14
+        },
+        "triangles": 761,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_COMBATSHOTGUN",
+        "hash": {
+            "signed": 94989220,
+            "unsigned": 94989220,
+            "hex": "0x05A96BA4"
+        },
+        "size": {
+            "width": 0.91,
+            "length": 0.06,
+            "height": 0.19
+        },
+        "triangles": 4627,
+        "pack": "mpheist4"
+    },
+    {
+        "weaponName": "WEAPON_COMPACTLAUNCHER",
+        "hash": {
+            "signed": 125959754,
+            "unsigned": 125959754,
+            "hex": "0x0781FE4A"
+        },
+        "size": {
+            "width": 0.29,
+            "length": 0.06,
+            "height": 0.16
+        },
+        "triangles": 1637,
+        "pack": "mpbiker"
+    },
+    {
+        "weaponName": "WEAPON_COMPACTRIFLE",
+        "hash": {
+            "signed": 1649403952,
+            "unsigned": 1649403952,
+            "hex": "0x624FE830"
+        },
+        "size": {
+            "width": 0.46,
+            "length": 0.06,
+            "height": 0.18
+        },
+        "triangles": 2950,
+        "pack": "mplowrider2"
+    },
+    {
+        "weaponName": "WEAPON_COUGAR",
+        "hash": {
+            "signed": 148160082,
+            "unsigned": 148160082,
+            "hex": "0x08D4BE52"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_COW",
+        "hash": {
+            "signed": 94548753,
+            "unsigned": 94548753,
+            "hex": "0x05A2B311"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_COYOTE",
+        "hash": {
+            "signed": 1161062353,
+            "unsigned": 1161062353,
+            "hex": "0x453467D1"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_CROWBAR",
+        "hash": {
+            "signed": -2067956739,
+            "unsigned": 2227010557,
+            "hex": "0x84BD7BFD"
+        },
+        "size": {
+            "width": 0.11,
+            "length": 0.03,
+            "height": 0.49
+        },
+        "triangles": 1378,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_DAGGER",
+        "hash": {
+            "signed": -1834847097,
+            "unsigned": 2460120199,
+            "hex": "0x92A27487"
+        },
+        "size": {
+            "width": 0.11,
+            "length": 0.02,
+            "height": 0.39
+        },
+        "triangles": 960,
+        "pack": "mphipster"
+    },
+    {
+        "weaponName": "WEAPON_DBSHOTGUN",
+        "hash": {
+            "signed": -275439685,
+            "unsigned": 4019527611,
+            "hex": "0xEF951FBB"
+        },
+        "size": {
+            "width": 0.5,
+            "length": 0.05,
+            "height": 0.17
+        },
+        "triangles": 1326,
+        "pack": "mplowrider2"
+    },
+    {
+        "weaponName": "WEAPON_DEER",
+        "hash": {
+            "signed": -188319074,
+            "unsigned": 4106648222,
+            "hex": "0xF4C67A9E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_DIGISCANNER",
+        "hash": {
+            "signed": -38085395,
+            "unsigned": 4256881901,
+            "hex": "0xFDBADCED"
+        },
+        "size": {
+            "width": 0.09,
+            "length": 0.22,
+            "height": 0.49
+        },
+        "triangles": 3771,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_DOUBLEACTION",
+        "hash": {
+            "signed": -1746263880,
+            "unsigned": 2548703416,
+            "hex": "0x97EA20B8"
+        },
+        "size": {
+            "width": 0.32,
+            "length": 0.04,
+            "height": 0.14
+        },
+        "triangles": 1844,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "WEAPON_DROWNING",
+        "hash": {
+            "signed": -10959621,
+            "unsigned": 4284007675,
+            "hex": "0xFF58C4FB"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_DROWNING_IN_VEHICLE",
+        "hash": {
+            "signed": 1936677264,
+            "unsigned": 1936677264,
+            "hex": "0x736F5990"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_ELECTRIC_FENCE",
+        "hash": {
+            "signed": -1833087301,
+            "unsigned": 2461879995,
+            "hex": "0x92BD4EBB"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_EMPLAUNCHER",
+        "hash": {
+            "signed": -618237638,
+            "unsigned": 3676729658,
+            "hex": "0xDB26713A"
+        },
+        "size": {
+            "width": 0.3,
+            "length": 0.05,
+            "height": 0.18
+        },
+        "triangles": 3405,
+        "pack": "mpsecurity"
+    },
+    {
+        "weaponName": "WEAPON_EXHAUSTION",
+        "hash": {
+            "signed": 910830060,
+            "unsigned": 910830060,
+            "hex": "0x364A29EC"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_EXPLOSION",
+        "hash": {
+            "signed": 539292904,
+            "unsigned": 539292904,
+            "hex": "0x2024F4E8"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_FALL",
+        "hash": {
+            "signed": -842959696,
+            "unsigned": 3452007600,
+            "hex": "0xCDC174B0"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_FERTILIZERCAN",
+        "hash": {
+            "signed": 406929569,
+            "unsigned": 406929569,
+            "hex": "0x184140A1"
+        },
+        "size": {
+            "width": 0.34,
+            "length": 0.15,
+            "height": 0.46
+        },
+        "triangles": 8588,
+        "pack": "mpsecurity"
+    },
+    {
+        "weaponName": "WEAPON_FIRE",
+        "hash": {
+            "signed": -544306709,
+            "unsigned": 3750660587,
+            "hex": "0xDF8E89EB"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_FIREEXTINGUISHER",
+        "hash": {
+            "signed": 101631238,
+            "unsigned": 101631238,
+            "hex": "0x060EC506"
+        },
+        "size": {
+            "width": 0.34,
+            "length": 0.15,
+            "height": 0.57
+        },
+        "triangles": 2227,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_FIREWORK",
+        "hash": {
+            "signed": 2138347493,
+            "unsigned": 2138347493,
+            "hex": "0x7F7497E5"
+        },
+        "size": {
+            "width": 0.83,
+            "length": 0.17,
+            "height": 0.29
+        },
+        "triangles": 750,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_FLARE",
+        "hash": {
+            "signed": 1233104067,
+            "unsigned": 1233104067,
+            "hex": "0x497FACC3"
+        },
+        "size": {
+            "width": 0.04,
+            "length": 0.04,
+            "height": 0.22
+        },
+        "triangles": 474,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_FLAREGUN",
+        "hash": {
+            "signed": 1198879012,
+            "unsigned": 1198879012,
+            "hex": "0x47757124"
+        },
+        "size": {
+            "width": 0.24,
+            "length": 0.04,
+            "height": 0.14
+        },
+        "triangles": 466,
+        "pack": "mpheist"
+    },
+    {
+        "weaponName": "WEAPON_FLASHLIGHT",
+        "hash": {
+            "signed": -1951375401,
+            "unsigned": 2343591895,
+            "hex": "0x8BB05FD7"
+        },
+        "size": {
+            "width": 0.04,
+            "length": 0.04,
+            "height": 0.2
+        },
+        "triangles": 1546,
+        "pack": "mphalloween"
+    },
+    {
+        "weaponName": "WEAPON_GADGETPISTOL",
+        "hash": {
+            "signed": 1470379660,
+            "unsigned": 1470379660,
+            "hex": "0x57A4368C"
+        },
+        "size": {
+            "width": 0.25,
+            "length": 0.02,
+            "height": 0.12
+        },
+        "triangles": 1440,
+        "pack": "mpheist4"
+    },
+    {
+        "weaponName": "WEAPON_GARBAGEBAG",
+        "hash": {
+            "signed": -499989876,
+            "unsigned": 3794977420,
+            "hex": "0xE232C28C"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist"
+    },
+    {
+        "weaponName": "WEAPON_GOLFCLUB",
+        "hash": {
+            "signed": 1141786504,
+            "unsigned": 1141786504,
+            "hex": "0x440E4788"
+        },
+        "size": {
+            "width": 0.12,
+            "length": 0.03,
+            "height": 1.03
+        },
+        "triangles": 1308,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_GRENADE",
+        "hash": {
+            "signed": -1813897027,
+            "unsigned": 2481070269,
+            "hex": "0x93E220BD"
+        },
+        "size": {
+            "width": 0.08,
+            "length": 0.08,
+            "height": 0.13
+        },
+        "triangles": 762,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_GRENADELAUNCHER",
+        "hash": {
+            "signed": -1568386805,
+            "unsigned": 2726580491,
+            "hex": "0xA284510B"
+        },
+        "size": {
+            "width": 0.7,
+            "length": 0.16,
+            "height": 0.21
+        },
+        "triangles": 2464,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_GRENADELAUNCHER_SMOKE",
+        "hash": {
+            "signed": 1305664598,
+            "unsigned": 1305664598,
+            "hex": "0x4DD2DC56"
+        },
+        "size": {
+            "width": 0.7,
+            "length": 0.16,
+            "height": 0.21
+        },
+        "triangles": 2464,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_GUSENBERG",
+        "hash": {
+            "signed": 1627465347,
+            "unsigned": 1627465347,
+            "hex": "0x61012683"
+        },
+        "size": {
+            "width": 0.74,
+            "length": 0.03,
+            "height": 0.19
+        },
+        "triangles": 1722,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_HACKINGDEVICE",
+        "hash": {
+            "signed": 485882440,
+            "unsigned": 485882440,
+            "hex": "0x1CF5FA48"
+        },
+        "size": {
+            "width": 0.06,
+            "length": 0.1,
+            "height": 0.44
+        },
+        "triangles": 2251,
+        "pack": "mp2023_02"
+    },
+    {
+        "weaponName": "WEAPON_HAMMER",
+        "hash": {
+            "signed": 1317494643,
+            "unsigned": 1317494643,
+            "hex": "0x4E875F73"
+        },
+        "size": {
+            "width": 0.15,
+            "length": 0.03,
+            "height": 0.39
+        },
+        "triangles": 1495,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_HAMMERHEAD_SHARK",
+        "hash": {
+            "signed": -1263987253,
+            "unsigned": 3030980043,
+            "hex": "0xB4A915CB"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_HANDCUFFS",
+        "hash": {
+            "signed": -800287667,
+            "unsigned": 3494679629,
+            "hex": "0xD04C944D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mpheist"
+    },
+    {
+        "weaponName": "WEAPON_HATCHET",
+        "hash": {
+            "signed": -102973651,
+            "unsigned": 4191993645,
+            "hex": "0xF9DCBF2D"
+        },
+        "size": {
+            "width": 0.18,
+            "length": 0.04,
+            "height": 0.53
+        },
+        "triangles": 914,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_HAZARDCAN",
+        "hash": {
+            "signed": -1168940174,
+            "unsigned": 3126027122,
+            "hex": "0xBA536372"
+        },
+        "size": {
+            "width": 0.34,
+            "length": 0.15,
+            "height": 0.46
+        },
+        "triangles": 8586,
+        "pack": "mpheist3"
+    },
+    {
+        "weaponName": "WEAPON_HEAVYPISTOL",
+        "hash": {
+            "signed": -771403250,
+            "unsigned": 3523564046,
+            "hex": "0xD205520E"
+        },
+        "size": {
+            "width": 0.22,
+            "length": 0.03,
+            "height": 0.16
+        },
+        "triangles": 919,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_HEAVYRIFLE",
+        "hash": {
+            "signed": -947031628,
+            "unsigned": 3347935668,
+            "hex": "0xC78D71B4"
+        },
+        "size": {
+            "width": 0.79,
+            "length": 0.08,
+            "height": 0.21
+        },
+        "triangles": 5198,
+        "pack": "mpsecurity"
+    },
+    {
+        "weaponName": "WEAPON_HEAVYSHOTGUN",
+        "hash": {
+            "signed": 984333226,
+            "unsigned": 984333226,
+            "hex": "0x3AABBBAA"
+        },
+        "size": {
+            "width": 0.89,
+            "length": 0.06,
+            "height": 0.19
+        },
+        "triangles": 1525,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_HEAVYSNIPER",
+        "hash": {
+            "signed": 205991906,
+            "unsigned": 205991906,
+            "hex": "0x0C472FE2"
+        },
+        "size": {
+            "width": 1.16,
+            "length": 0.07,
+            "height": 0.19
+        },
+        "triangles": 1176,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_HEAVYSNIPER_MK2",
+        "hash": {
+            "signed": 177293209,
+            "unsigned": 177293209,
+            "hex": "0x0A914799"
+        },
+        "size": {
+            "width": 0.82,
+            "length": 0.1,
+            "height": 0.2
+        },
+        "triangles": 4220,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "WEAPON_HELI_CRASH",
+        "hash": {
+            "signed": 341774354,
+            "unsigned": 341774354,
+            "hex": "0x145F1012"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_HEN",
+        "hash": {
+            "signed": 955837630,
+            "unsigned": 955837630,
+            "hex": "0x38F8ECBE"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_HIT_BY_WATER_CANNON",
+        "hash": {
+            "signed": -868994466,
+            "unsigned": 3425972830,
+            "hex": "0xCC34325E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_HOMINGLAUNCHER",
+        "hash": {
+            "signed": 1672152130,
+            "unsigned": 1672152130,
+            "hex": "0x63AB0442"
+        },
+        "size": {
+            "width": 0.97,
+            "length": 0.16,
+            "height": 0.24
+        },
+        "triangles": 5747,
+        "pack": "mpchristmas2"
+    },
+    {
+        "weaponName": "WEAPON_KILLER_WHALE",
+        "hash": {
+            "signed": -96609051,
+            "unsigned": 4198358245,
+            "hex": "0xFA3DDCE5"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_KNIFE",
+        "hash": {
+            "signed": -1716189206,
+            "unsigned": 2578778090,
+            "hex": "0x99B507EA"
+        },
+        "size": {
+            "width": 0.05,
+            "length": 0.03,
+            "height": 0.33
+        },
+        "triangles": 1016,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_KNUCKLE",
+        "hash": {
+            "signed": -656458692,
+            "unsigned": 3638508604,
+            "hex": "0xD8DF3C3C"
+        },
+        "size": {
+            "width": 0.03,
+            "length": 0.07,
+            "height": 0.11
+        },
+        "triangles": 2820,
+        "pack": "mpluxe2"
+    },
+    {
+        "weaponName": "WEAPON_MACHETE",
+        "hash": {
+            "signed": -581044007,
+            "unsigned": 3713923289,
+            "hex": "0xDD5DF8D9"
+        },
+        "size": {
+            "width": 0.08,
+            "length": 0.02,
+            "height": 0.48
+        },
+        "triangles": 2452,
+        "pack": "mplowrider"
+    },
+    {
+        "weaponName": "WEAPON_MACHINEPISTOL",
+        "hash": {
+            "signed": -619010992,
+            "unsigned": 3675956304,
+            "hex": "0xDB1AA450"
+        },
+        "size": {
+            "width": 0.31,
+            "length": 0.04,
+            "height": 0.16
+        },
+        "triangles": 3313,
+        "pack": "mplowrider"
+    },
+    {
+        "weaponName": "WEAPON_MARKSMANPISTOL",
+        "hash": {
+            "signed": -598887786,
+            "unsigned": 3696079510,
+            "hex": "0xDC4DB296"
+        },
+        "size": {
+            "width": 0.45,
+            "length": 0.03,
+            "height": 0.18
+        },
+        "triangles": 1725,
+        "pack": "mpluxe2"
+    },
+    {
+        "weaponName": "WEAPON_MARKSMANRIFLE",
+        "hash": {
+            "signed": -952879014,
+            "unsigned": 3342088282,
+            "hex": "0xC734385A"
+        },
+        "size": {
+            "width": 0.88,
+            "length": 0.05,
+            "height": 0.16
+        },
+        "triangles": 1575,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_MARKSMANRIFLE_MK2",
+        "hash": {
+            "signed": 1785463520,
+            "unsigned": 1785463520,
+            "hex": "0x6A6C02E0"
+        },
+        "size": {
+            "width": 0.74,
+            "length": 0.06,
+            "height": 0.18
+        },
+        "triangles": 6947,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "WEAPON_METALDETECTOR",
+        "hash": {
+            "signed": -610080759,
+            "unsigned": 3684886537,
+            "hex": "0xDBA2E809"
+        },
+        "size": {
+            "width": 0.07,
+            "length": 0.12,
+            "height": 0.35
+        },
+        "triangles": 2435,
+        "pack": "mpsum2"
+    },
+    {
+        "weaponName": "WEAPON_MG",
+        "hash": {
+            "signed": -1660422300,
+            "unsigned": 2634544996,
+            "hex": "0x9D07F764"
+        },
+        "size": {
+            "width": 1.02,
+            "length": 0.11,
+            "height": 0.21
+        },
+        "triangles": 2100,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_MICROSMG",
+        "hash": {
+            "signed": 324215364,
+            "unsigned": 324215364,
+            "hex": "0x13532244"
+        },
+        "size": {
+            "width": 0.55,
+            "length": 0.05,
+            "height": 0.2
+        },
+        "triangles": 1020,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_MILITARYRIFLE",
+        "hash": {
+            "signed": -1658906650,
+            "unsigned": 2636060646,
+            "hex": "0x9D1F17E6"
+        },
+        "size": {
+            "width": 0.84,
+            "length": 0.09,
+            "height": 0.19
+        },
+        "triangles": 4609,
+        "pack": "mpheist4"
+    },
+    {
+        "weaponName": "WEAPON_MINIGUN",
+        "hash": {
+            "signed": 1119849093,
+            "unsigned": 1119849093,
+            "hex": "0x42BF8A85"
+        },
+        "size": {
+            "width": 0.99,
+            "length": 0.29,
+            "height": 0.3
+        },
+        "triangles": 2170,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_MINISMG",
+        "hash": {
+            "signed": -1121678507,
+            "unsigned": 3173288789,
+            "hex": "0xBD248B55"
+        },
+        "size": {
+            "width": 0.32,
+            "length": 0.06,
+            "height": 0.18
+        },
+        "triangles": 1796,
+        "pack": "mpbiker"
+    },
+    {
+        "weaponName": "WEAPON_MOLOTOV",
+        "hash": {
+            "signed": 615608432,
+            "unsigned": 615608432,
+            "hex": "0x24B17070"
+        },
+        "size": {
+            "width": 0.08,
+            "length": 0.07,
+            "height": 0.32
+        },
+        "triangles": 568,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_MUSKET",
+        "hash": {
+            "signed": -1466123874,
+            "unsigned": 2828843422,
+            "hex": "0xA89CB99E"
+        },
+        "size": {
+            "width": 1.11,
+            "length": 0.05,
+            "height": 0.19
+        },
+        "triangles": 4836,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_NAVYREVOLVER",
+        "hash": {
+            "signed": -1853920116,
+            "unsigned": 2441047180,
+            "hex": "0x917F6C8C"
+        },
+        "size": {
+            "width": 0.42,
+            "length": 0.04,
+            "height": 0.14
+        },
+        "triangles": 2270,
+        "pack": "mpheist3"
+    },
+    {
+        "weaponName": "WEAPON_NEWSPAPER",
+        "hash": {
+            "signed": -1631880045,
+            "unsigned": 2663087251,
+            "hex": "0x9EBB7C93"
+        },
+        "size": {
+            "width": 0.07,
+            "length": 0.08,
+            "height": 0.31
+        },
+        "triangles": 145,
+        "pack": "mp2025_02"
+    },
+    {
+        "weaponName": "WEAPON_NIGHTSTICK",
+        "hash": {
+            "signed": 1737195953,
+            "unsigned": 1737195953,
+            "hex": "0x678B81B1"
+        },
+        "size": {
+            "width": 0.15,
+            "length": 0.04,
+            "height": 0.57
+        },
+        "triangles": 2072,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_PASSENGER_ROCKET",
+        "hash": {
+            "signed": 375527679,
+            "unsigned": 375527679,
+            "hex": "0x166218FF"
+        },
+        "size": {
+            "width": 0.96,
+            "length": 0.13,
+            "height": 0.21
+        },
+        "triangles": 1810,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_PETROLCAN",
+        "hash": {
+            "signed": 883325847,
+            "unsigned": 883325847,
+            "hex": "0x34A67B97"
+        },
+        "size": {
+            "width": 0.34,
+            "length": 0.15,
+            "height": 0.46
+        },
+        "triangles": 8586,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_PIG",
+        "hash": {
+            "signed": 1205296881,
+            "unsigned": 1205296881,
+            "hex": "0x47D75EF1"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_PIPEBOMB",
+        "hash": {
+            "signed": -1169823560,
+            "unsigned": 3125143736,
+            "hex": "0xBA45E8B8"
+        },
+        "size": {
+            "width": 0.06,
+            "length": 0.05,
+            "height": 0.18
+        },
+        "triangles": 334,
+        "pack": "mpbiker"
+    },
+    {
+        "weaponName": "WEAPON_PISTOL",
+        "hash": {
+            "signed": 453432689,
+            "unsigned": 453432689,
+            "hex": "0x1B06D571"
+        },
+        "size": {
+            "width": 0.22,
+            "length": 0.03,
+            "height": 0.13
+        },
+        "triangles": 798,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_PISTOL50",
+        "hash": {
+            "signed": -1716589765,
+            "unsigned": 2578377531,
+            "hex": "0x99AEEB3B"
+        },
+        "size": {
+            "width": 0.26,
+            "length": 0.04,
+            "height": 0.16
+        },
+        "triangles": 769,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_PISTOL_MK2",
+        "hash": {
+            "signed": -1075685676,
+            "unsigned": 3219281620,
+            "hex": "0xBFE256D4"
+        },
+        "size": {
+            "width": 0.22,
+            "length": 0.03,
+            "height": 0.13
+        },
+        "triangles": 2285,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "WEAPON_PISTOLXM3",
+        "hash": {
+            "signed": 465894841,
+            "unsigned": 465894841,
+            "hex": "0x1BC4FDB9"
+        },
+        "size": {
+            "width": 0.18,
+            "length": 0.03,
+            "height": 0.13
+        },
+        "triangles": 2445,
+        "pack": "mpchristmas3"
+    },
+    {
+        "weaponName": "WEAPON_POOLCUE",
+        "hash": {
+            "signed": -1810795771,
+            "unsigned": 2484171525,
+            "hex": "0x94117305"
+        },
+        "size": {
+            "width": 0.04,
+            "length": 0.04,
+            "height": 0.78
+        },
+        "triangles": 106,
+        "pack": "mpbiker"
+    },
+    {
+        "weaponName": "WEAPON_PRECISIONRIFLE",
+        "hash": {
+            "signed": 1853742572,
+            "unsigned": 1853742572,
+            "hex": "0x6E7DDDEC"
+        },
+        "size": {
+            "width": 1.1,
+            "length": 0.09,
+            "height": 0.2
+        },
+        "triangles": 8170,
+        "pack": "mpsum2"
+    },
+    {
+        "weaponName": "WEAPON_PROXMINE",
+        "hash": {
+            "signed": -1420407917,
+            "unsigned": 2874559379,
+            "hex": "0xAB564B93"
+        },
+        "size": {
+            "width": 0.08,
+            "length": 0.2,
+            "height": 0.06
+        },
+        "triangles": 1720,
+        "pack": "mpchristmas2"
+    },
+    {
+        "weaponName": "WEAPON_PUMPSHOTGUN",
+        "hash": {
+            "signed": 487013001,
+            "unsigned": 487013001,
+            "hex": "0x1D073A89"
+        },
+        "size": {
+            "width": 0.88,
+            "length": 0.06,
+            "height": 0.17
+        },
+        "triangles": 1579,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_PUMPSHOTGUN_MK2",
+        "hash": {
+            "signed": 1432025498,
+            "unsigned": 1432025498,
+            "hex": "0x555AF99A"
+        },
+        "size": {
+            "width": 0.88,
+            "length": 0.06,
+            "height": 0.18
+        },
+        "triangles": 4341,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "WEAPON_RABBIT",
+        "hash": {
+            "signed": -1501041657,
+            "unsigned": 2793925639,
+            "hex": "0xA687EC07"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_RAILGUN",
+        "hash": {
+            "signed": 1834241177,
+            "unsigned": 1834241177,
+            "hex": "0x6D544C99"
+        },
+        "size": {
+            "width": 0.91,
+            "length": 0.05,
+            "height": 0.23
+        },
+        "triangles": 3642,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_RAILGUNXM3",
+        "hash": {
+            "signed": -22923932,
+            "unsigned": 4272043364,
+            "hex": "0xFEA23564"
+        },
+        "size": {
+            "width": 0.91,
+            "length": 0.05,
+            "height": 0.23
+        },
+        "triangles": 3642,
+        "pack": "mpchristmas3"
+    },
+    {
+        "weaponName": "WEAPON_RAMMED_BY_CAR",
+        "hash": {
+            "signed": 133987706,
+            "unsigned": 133987706,
+            "hex": "0x07FC7D7A"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_RAYCARBINE",
+        "hash": {
+            "signed": 1198256469,
+            "unsigned": 1198256469,
+            "hex": "0x476BF155"
+        },
+        "size": {
+            "width": 0.78,
+            "length": 0.2,
+            "height": 0.27
+        },
+        "triangles": 1287,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "WEAPON_RAYMINIGUN",
+        "hash": {
+            "signed": -1238556825,
+            "unsigned": 3056410471,
+            "hex": "0xB62D1F67"
+        },
+        "size": {
+            "width": 1.22,
+            "length": 0.28,
+            "height": 0.36
+        },
+        "triangles": 3268,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "WEAPON_RAYPISTOL",
+        "hash": {
+            "signed": -1355376991,
+            "unsigned": 2939590305,
+            "hex": "0xAF3696A1"
+        },
+        "size": {
+            "width": 0.3,
+            "length": 0.05,
+            "height": 0.16
+        },
+        "triangles": 2192,
+        "pack": "mpchristmas2018"
+    },
+    {
+        "weaponName": "WEAPON_REMOTESNIPER",
+        "hash": {
+            "signed": 856002082,
+            "unsigned": 856002082,
+            "hex": "0x33058E22"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_REVOLVER",
+        "hash": {
+            "signed": -1045183535,
+            "unsigned": 3249783761,
+            "hex": "0xC1B3C3D1"
+        },
+        "size": {
+            "width": 0.34,
+            "length": 0.04,
+            "height": 0.17
+        },
+        "triangles": 3206,
+        "pack": "mpapartment"
+    },
+    {
+        "weaponName": "WEAPON_REVOLVER_MK2",
+        "hash": {
+            "signed": -879347409,
+            "unsigned": 3415619887,
+            "hex": "0xCB96392F"
+        },
+        "size": {
+            "width": 0.33,
+            "length": 0.04,
+            "height": 0.18
+        },
+        "triangles": 3835,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "WEAPON_RPG",
+        "hash": {
+            "signed": -1312131151,
+            "unsigned": 2982836145,
+            "hex": "0xB1CA77B1"
+        },
+        "size": {
+            "width": 0.96,
+            "length": 0.13,
+            "height": 0.21
+        },
+        "triangles": 1810,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_RUN_OVER_BY_CAR",
+        "hash": {
+            "signed": -1553120962,
+            "unsigned": 2741846334,
+            "hex": "0xA36D413E"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_SAWNOFFSHOTGUN",
+        "hash": {
+            "signed": 2017895192,
+            "unsigned": 2017895192,
+            "hex": "0x7846A318"
+        },
+        "size": {
+            "width": 0.47,
+            "length": 0.05,
+            "height": 0.17
+        },
+        "triangles": 938,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_SMALL_DOG",
+        "hash": {
+            "signed": -1148198339,
+            "unsigned": 3146768957,
+            "hex": "0xBB8FE23D"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_SMG",
+        "hash": {
+            "signed": 736523883,
+            "unsigned": 736523883,
+            "hex": "0x2BE6766B"
+        },
+        "size": {
+            "width": 0.7,
+            "length": 0.05,
+            "height": 0.21
+        },
+        "triangles": 1427,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_SMG_MK2",
+        "hash": {
+            "signed": 2024373456,
+            "unsigned": 2024373456,
+            "hex": "0x78A97CD0"
+        },
+        "size": {
+            "width": 0.39,
+            "length": 0.06,
+            "height": 0.21
+        },
+        "triangles": 2549,
+        "pack": "mpgunrunning"
+    },
+    {
+        "weaponName": "WEAPON_SMOKEGRENADE",
+        "hash": {
+            "signed": -37975472,
+            "unsigned": 4256991824,
+            "hex": "0xFDBC8A50"
+        },
+        "size": {
+            "width": 0.08,
+            "length": 0.08,
+            "height": 0.18
+        },
+        "triangles": 730,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_SNIPERRIFLE",
+        "hash": {
+            "signed": 100416529,
+            "unsigned": 100416529,
+            "hex": "0x05FC3C11"
+        },
+        "size": {
+            "width": 1.09,
+            "length": 0.09,
+            "height": 0.17
+        },
+        "triangles": 2262,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_SNOWBALL",
+        "hash": {
+            "signed": 126349499,
+            "unsigned": 126349499,
+            "hex": "0x0787F0BB"
+        },
+        "size": {
+            "width": 0.08,
+            "length": 0.09,
+            "height": 0.08
+        },
+        "triangles": 192,
+        "pack": "mpchristmas2"
+    },
+    {
+        "weaponName": "WEAPON_SNOWLAUNCHER",
+        "hash": {
+            "signed": 62870901,
+            "unsigned": 62870901,
+            "hex": "0x03BF5575"
+        },
+        "size": {
+            "width": 0.29,
+            "length": 0.06,
+            "height": 0.16
+        },
+        "triangles": 1637,
+        "pack": "mp2023_02"
+    },
+    {
+        "weaponName": "WEAPON_SNSPISTOL",
+        "hash": {
+            "signed": -1076751822,
+            "unsigned": 3218215474,
+            "hex": "0xBFD21232"
+        },
+        "size": {
+            "width": 0.15,
+            "length": 0.02,
+            "height": 0.13
+        },
+        "triangles": 604,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_SNSPISTOL_MK2",
+        "hash": {
+            "signed": -2009644972,
+            "unsigned": 2285322324,
+            "hex": "0x88374054"
+        },
+        "size": {
+            "width": 0.15,
+            "length": 0.03,
+            "height": 0.13
+        },
+        "triangles": 1209,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "WEAPON_SPECIALCARBINE",
+        "hash": {
+            "signed": -1063057011,
+            "unsigned": 3231910285,
+            "hex": "0xC0A3098D"
+        },
+        "size": {
+            "width": 0.76,
+            "length": 0.07,
+            "height": 0.24
+        },
+        "triangles": 2187,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_SPECIALCARBINE_MK2",
+        "hash": {
+            "signed": -1768145561,
+            "unsigned": 2526821735,
+            "hex": "0x969C3D67"
+        },
+        "size": {
+            "width": 0.74,
+            "length": 0.06,
+            "height": 0.23
+        },
+        "triangles": 5897,
+        "pack": "mpchristmas2017"
+    },
+    {
+        "weaponName": "WEAPON_STICKYBOMB",
+        "hash": {
+            "signed": 741814745,
+            "unsigned": 741814745,
+            "hex": "0x2C3731D9"
+        },
+        "size": {
+            "width": 0.09,
+            "length": 0.23,
+            "height": 0.08
+        },
+        "triangles": 820,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_STINGER",
+        "hash": {
+            "signed": 1752584910,
+            "unsigned": 1752584910,
+            "hex": "0x687652CE"
+        },
+        "size": {
+            "width": 0.96,
+            "length": 0.13,
+            "height": 0.21
+        },
+        "triangles": 1810,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_STONE_HATCHET",
+        "hash": {
+            "signed": 940833800,
+            "unsigned": 940833800,
+            "hex": "0x3813FC08"
+        },
+        "size": {
+            "width": 0.24,
+            "length": 0.07,
+            "height": 0.52
+        },
+        "triangles": 3899,
+        "pack": "mpbattle"
+    },
+    {
+        "weaponName": "WEAPON_STRICKLER",
+        "hash": {
+            "signed": -1916886713,
+            "unsigned": 2378080583,
+            "hex": "0x8DBEA147"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "mp2024_02_g9ec"
+    },
+    {
+        "weaponName": "WEAPON_STUNGUN",
+        "hash": {
+            "signed": 911657153,
+            "unsigned": 911657153,
+            "hex": "0x3656C8C1"
+        },
+        "size": {
+            "width": 0.21,
+            "length": 0.04,
+            "height": 0.12
+        },
+        "triangles": 422,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_STUNGUN_MP",
+        "hash": {
+            "signed": 1171102963,
+            "unsigned": 1171102963,
+            "hex": "0x45CD9CF3"
+        },
+        "size": {
+            "width": 0.21,
+            "length": 0.04,
+            "height": 0.12
+        },
+        "triangles": 422,
+        "pack": "mpsecurity"
+    },
+    {
+        "weaponName": "WEAPON_STUNROD",
+        "hash": {
+            "signed": -624951259,
+            "unsigned": 3670016037,
+            "hex": "0xDAC00025"
+        },
+        "size": {
+            "width": 0.1,
+            "length": 0.1,
+            "height": 0.56
+        },
+        "triangles": 9202,
+        "pack": "mp2024_01"
+    },
+    {
+        "weaponName": "WEAPON_SWITCHBLADE",
+        "hash": {
+            "signed": -538741184,
+            "unsigned": 3756226112,
+            "hex": "0xDFE37640"
+        },
+        "size": {
+            "width": 0.05,
+            "length": 0.03,
+            "height": 0.27
+        },
+        "triangles": 2280,
+        "pack": "mpapartment"
+    },
+    {
+        "weaponName": "WEAPON_TACTICALRIFLE",
+        "hash": {
+            "signed": -774507221,
+            "unsigned": 3520460075,
+            "hex": "0xD1D5F52B"
+        },
+        "size": {
+            "width": 0.92,
+            "length": 0.06,
+            "height": 0.22
+        },
+        "triangles": 4085,
+        "pack": "mpsum2"
+    },
+    {
+        "weaponName": "WEAPON_TECPISTOL",
+        "hash": {
+            "signed": 350597077,
+            "unsigned": 350597077,
+            "hex": "0x14E5AFD5"
+        },
+        "size": {
+            "width": 0.33,
+            "length": 0.06,
+            "height": 0.19
+        },
+        "triangles": 3493,
+        "pack": "mp2023_01"
+    },
+    {
+        "weaponName": "WEAPON_TIGER_SHARK",
+        "hash": {
+            "signed": 743550225,
+            "unsigned": 743550225,
+            "hex": "0x2C51AD11"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_TRANQUILIZER",
+        "hash": {
+            "signed": 849905853,
+            "unsigned": 849905853,
+            "hex": "0x32A888BD"
+        },
+        "size": {
+            "width": 0.21,
+            "length": 0.04,
+            "height": 0.12
+        },
+        "triangles": 422,
+        "pack": "mpheist3"
+    },
+    {
+        "weaponName": "WEAPON_UNARMED",
+        "hash": {
+            "signed": -1569615261,
+            "unsigned": 2725352035,
+            "hex": "0xA2719263"
+        },
+        "size": null,
+        "triangles": null,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_VEHICLE_ROCKET",
+        "hash": {
+            "signed": -1090665087,
+            "unsigned": 3204302209,
+            "hex": "0xBEFDC581"
+        },
+        "size": {
+            "width": 0.96,
+            "length": 0.13,
+            "height": 0.21
+        },
+        "triangles": 1810,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_VINTAGEPISTOL",
+        "hash": {
+            "signed": 137902532,
+            "unsigned": 137902532,
+            "hex": "0x083839C4"
+        },
+        "size": {
+            "width": 0.25,
+            "length": 0.02,
+            "height": 0.13
+        },
+        "triangles": 561,
+        "pack": "Title update"
+    },
+    {
+        "weaponName": "WEAPON_WRENCH",
+        "hash": {
+            "signed": 419712736,
+            "unsigned": 419712736,
+            "hex": "0x19044EE0"
+        },
+        "size": {
+            "width": 0.11,
+            "length": 0.04,
+            "height": 0.57
+        },
+        "triangles": 1086,
+        "pack": "mpbiker"
+    }
+]
